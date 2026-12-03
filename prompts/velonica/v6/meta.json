@@ -1,0 +1,13 @@
+{
+  "prompt_version_id": "29a739e4-6164-45ca-ad8a-45ae48d4de3a",
+  "session_id": "78279566-3fb0-4643-ba91-10335f6d5179",
+  "version_no": 6,
+  "parent_version_id": "018f501a-6cf6-439a-b223-f630595c6d20",
+  "model": "v6",
+  "weirdness": 35.0,
+  "style_influence": "strong",
+  "vocal_gender": "female",
+  "exclude": "no shouted vocals, no growled vocals, no operatic soprano, no one blended vocalist",
+  "rationale": "pattern from WHITE JAM Amazing Me voice map: female anchor, male 10-15s rap bursts, ad-libs bridge every handoff",
+  "diff": "male no longer owns all verses; short rap bursts inserted after female blocks, ad-libs enter 2 lines before each switch, male backing chants in final section"
+}

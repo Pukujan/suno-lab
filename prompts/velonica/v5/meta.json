@@ -1,0 +1,13 @@
+{
+  "prompt_version_id": "018f501a-6cf6-439a-b223-f630595c6d20",
+  "session_id": "78279566-3fb0-4643-ba91-10335f6d5179",
+  "version_no": 5,
+  "parent_version_id": "1242f7e9-9d97-4faf-b816-b28975e24d84",
+  "model": "v6",
+  "weirdness": 35.0,
+  "style_influence": "strong",
+  "vocal_gender": "female",
+  "exclude": "no shouted vocals, no growled vocals, no operatic soprano, no single blended vocalist",
+  "rationale": "twin-vocal casting borrowed from published Suno prompts: named roles, explicit section ownership, anti-blend negative",
+  "diff": "style box restructured into labelled role blocks (Male Voice / Female Voice), Verse A/B naming matches tags, explicit 'Do not use one continuous vocalist'"
+}

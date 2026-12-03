@@ -1,0 +1,13 @@
+{
+  "prompt_version_id": "1242f7e9-9d97-4faf-b816-b28975e24d84",
+  "session_id": "78279566-3fb0-4643-ba91-10335f6d5179",
+  "version_no": 4,
+  "parent_version_id": "64497464-d3a1-4edc-a7ae-3b7304018e4c",
+  "model": "v6",
+  "weirdness": 35.0,
+  "style_influence": "strong",
+  "vocal_gender": "female",
+  "exclude": "no shouted vocals, no growled vocals, no operatic soprano, no layered reverb wash",
+  "rationale": "ad-libs used to sequence the two voices: verbal cues mark each male entrance, soft tails mark each female exit, English sprinkled as ad-libs not full lines",
+  "diff": "added Yo./Let's go./Check. entrances, inline [uh]/[yeah] ad-libs, (hold on...)/(oooh...) female tails, male spoken under chorus 2"
+}

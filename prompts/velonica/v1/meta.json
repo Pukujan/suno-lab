@@ -1,0 +1,13 @@
+{
+  "prompt_version_id": "9e63965a-88a5-4302-bc21-e40e27f357f6",
+  "session_id": "78279566-3fb0-4643-ba91-10335f6d5179",
+  "version_no": 1,
+  "parent_version_id": null,
+  "model": "v6",
+  "weirdness": 35.0,
+  "style_influence": "strong",
+  "vocal_gender": null,
+  "exclude": null,
+  "rationale": "baseline under corrected 8-min assumption",
+  "diff": "initial"
+}

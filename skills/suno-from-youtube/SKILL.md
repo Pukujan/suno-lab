@@ -287,6 +287,44 @@ voice a named role, and use ad-libs that begin **under the current singer**
 before the next voice enters. Never silently recast the user's singers while
 borrowing a sequencing pattern from another song.
 
+**CONFIRMED WORKING METHOD (user report, Velonica, 2026-12-03).** The
+producer-style arrangement brief plus the female/male role-casting and ad-lib
+handoff pattern produced a render the user said **worked well and sounded like
+Velonica**. Treat this as a validated starting recipe, not just a hypothesis:
+
+1. Put the arrangement arc in the **style brief**, including the extended
+   instrumental opening, break and outro — not only in section tags.
+2. Keep the style box **under 1000 characters**; use prioritized musical
+   behavior rather than a tag cloud.
+3. Give each singer a **named role and explicit section ownership**, with an
+   explicit `Do not use one continuous vocalist` constraint.
+4. For female-anchor/male-burst alternation, begin the male's short ad-libs
+   **under the female's current line** before his burst; return to her after it.
+5. Use **Variety=0** for diagnosis, Style Influence Strong, and the Vocal Gender
+   dropdown. Change one variable per test.
+6. Preserve working sections. Repair weak sections locally with Replace Section
+   or Extend rather than rerolling the whole song.
+
+**User-confirmed customization:** the female preference is **not a normal
+mid-register voice**. It is a **soft, airy, breathy, high-pitched female lead
+with glitchy pitched-up vocal chops**, high above a dense wide guitar wall,
+with intimate close-mic detail, light reverb and delay. Keep this timbre when
+the user says "my female singer".
+
+A second, distinct layer is a **distant processed female ghost-vocal echo**
+singing short lyric fragments **under the male rap**. It is not the same as the
+female chorus lead. Preserve both roles:
+- **Lead:** high airy breathy glitchy female choruses, vocal-forward.
+- **Ghost layer:** distant processed female fragments underneath male rap.
+
+Do not flatten these into a generic "soft hushed mid-register female" description.
+The user's v9 also uses around **120 BPM**, Japanese lo-fi rock, and a dense wide
+guitar wall rather than the earlier nearly-silent chorus arrangement.
+
+Evidence status: **user-confirmed successful render**, but not yet independently
+scored in `evaluations` because no render file was supplied. Do not upgrade this
+to a measured A/B claim until an audio file and settings are recorded.
+
 ## The measured "female-anchor / male-burst" split
 
 Verified 2026-12-03 by running a 13-chunk voice map over **WHITE JAM - Amazing Me**

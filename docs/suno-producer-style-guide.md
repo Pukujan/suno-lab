@@ -342,3 +342,51 @@ exact roles, handoff ad-libs, and enough lines for the section's length.
 
 If the intro or break is still too short, repair that section. Do not rewrite
 the female voice or reassign the lyrics to compensate.
+
+## 10. User-confirmed success and the v9 preference
+
+**2026-12-03, user report:** the producer-style method **worked well and sounded
+like Velonica**. This validates the recipe as a repeatable starting point:
+
+- arrangement arc in the main style brief
+- structured style box under 1000 characters
+- explicit named vocal roles and anti-blend constraint
+- female/male alternation with ad-libs bridging the handoff
+- Variety=0 for diagnosis, strong Style Influence, explicit Vocal Gender
+- local repair instead of rerolling a good song
+
+This is a **user-confirmed successful render**, not yet an independently measured
+A/B result. No render audio has been supplied to `eval/score.py`, so do not call
+it a measured comparison.
+
+### The user's preferred female sound
+
+Do **not** normalize this singer to “mid-register”:
+
+> Soft, airy, breathy, **high-pitched female voice** with **glitchy pitched-up
+> vocal chops** and intimate close-mic detail. Vocal-forward, high above a dense
+> wide guitar wall, with light reverb and delay.
+
+There are **two female-vocal roles**, and they must remain distinct:
+
+1. **Lead:** high airy breathy glitchy female choruses, vocal-forward.
+2. **Ghost layer:** distant processed female lyric fragments echoing **under the
+   male rap**.
+
+The ghost layer is not the chorus lead moved into the background; it is a
+separate textural role. Preserve both when iterating.
+
+### v9 starting point
+
+- around **120 BPM**, Japanese lo-fi rock
+- E minor, Em–C–D loop, continuous eighth-note bass
+- filtered synth opening into an extended distorted-guitar instrumental intro
+- second-half distorted lead-guitar/drums break
+- band drops to one ringing chord at the end
+- brief fast male rap-sung bursts between female blocks
+- rhythmic male backing chants in the final section
+- Exclude: blended vocalist, male-led full verses, operatic soprano, constant
+  backing choir, excessive vocal runs, long hall reverb on the lead vocal
+
+**v9 is the user's own customization, not a return to the earlier neutral
+female-voice baseline.**

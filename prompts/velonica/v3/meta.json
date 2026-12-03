@@ -1,0 +1,13 @@
+{
+  "prompt_version_id": "64497464-d3a1-4edc-a7ae-3b7304018e4c",
+  "session_id": "78279566-3fb0-4643-ba91-10335f6d5179",
+  "version_no": 3,
+  "parent_version_id": "e1b6bae2-cc1e-4c3b-bec5-2dc38f6029d4",
+  "model": "v6",
+  "weirdness": 35.0,
+  "style_influence": "strong",
+  "vocal_gender": "female",
+  "exclude": "no shouted vocals, no growled vocals, no operatic soprano, no layered reverb wash",
+  "rationale": "full arrangement: female leads choruses with band pulled back, male raps verses, distant vocalise flecks, English only in short slots",
+  "diff": "full-length version replacing the abbreviated pipeline test; bar counts removed, break tags repeated, vocal gender forced by dropdown"
+}

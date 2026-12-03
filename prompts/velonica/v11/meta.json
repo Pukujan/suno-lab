@@ -1,0 +1,13 @@
+{
+  "prompt_version_id": "a2d826c4-54a2-412b-9b74-31caa2086d2a",
+  "session_id": "78279566-3fb0-4643-ba91-10335f6d5179",
+  "version_no": 11,
+  "parent_version_id": "154e8698-dc6d-4b72-8f6a-dd0a803bc410",
+  "model": "v6",
+  "weirdness": 35.0,
+  "style_influence": "strong",
+  "vocal_gender": "female",
+  "exclude": "one continuous blended vocalist, male-led full verses, operatic soprano, constant backing choir, excessive vocal runs, long hall reverb on lead vocal",
+  "rationale": "bass-forward arrangement with distributed interludes, featured solo, and playful handclaps",
+  "diff": "from v10: added 5 bass interludes + featured bass solo + bass outro, added handclap layer on beats 2 and 4"
+}

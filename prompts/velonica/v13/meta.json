@@ -1,0 +1,13 @@
+{
+  "prompt_version_id": "d7d1bac2-f637-4551-ad42-476ea4288fce",
+  "session_id": "78279566-3fb0-4643-ba91-10335f6d5179",
+  "version_no": 13,
+  "parent_version_id": "8beb67a1-4aad-4681-941c-8d5f323b5db9",
+  "model": "v6",
+  "weirdness": 35.0,
+  "style_influence": "strong",
+  "vocal_gender": "female",
+  "exclude": "one continuous blended vocalist, male-led full verses, operatic soprano, constant backing choir, excessive vocal runs, long hall reverb on lead vocal",
+  "rationale": "chorus rewritten: hook on the bass, chantable against the claps, o-o-i-i vowel scheme instead of four identical -ai endings; removed the borrowed 'I'm still here' line",
+  "diff": "chorus replaced entirely; chorus 3 gets a distance variant on line 2; all other sections unchanged from v12"
+}

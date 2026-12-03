@@ -230,6 +230,27 @@ Max ~7 elements, most important first. A long comma list inside a tag collapses.
 2. **`airy`, `intimate`, `breathy`, `fragile` are the weakest words in the vocabulary.** They are texture words, and texture is the first thing lost under a dense wall-of-sound mix. They do not survive 12 seconds of distorted guitar.
 3. **A second vocal needs its own bars**, not a descriptor.
 
+**Sequencing two voices with ad-libs — the handoff trick.** A duet fails because
+Suno has to *infer* when the voice changes. Ad-libs make the change audible and
+unambiguous, because they are a different timbre appearing at a known word:
+
+- **Open the male section with a verbal cue.** `Yo.`, `Check.`, `Yeah.`, `Uh.` on
+  its own line before his first lyric. This is a real, genre-conventional signal
+  and it makes the rap entrance concrete rather than implied.
+- **Close the female section with a soft tail** so her exit is heard:
+  `(fading...)`, `(hmm...)`, `(ahh...)`.
+- **Hand off mid-line** where you want overlap: `...I'm still here [yeah]` puts
+  his voice *under* her last word instead of in a new section.
+- **Keep ad-libs 1–3 words.** Anything longer gets promoted to a lead line and
+  takes over the section — the same failure as a long standalone bracketed line.
+
+English ad-libs are the safest way to sprinkle English into a Japanese song,
+because they are genre-normal in both languages and do not risk switching the
+whole section's language. Reserve full English *phrases* for chorus ends.
+
+Do not put ad-libs in every line. Two or three per verse reads as production;
+one per line reads as a broken vocal.
+
 Working substitutions:
 | Weak | Use instead |
 |---|---|
@@ -248,8 +269,110 @@ Keep them to 2–4 words or one sustained vowel. Long interjections get promoted
 
 **Range-vs-register:** a voice that should be *high and soft* needs both properties named separately. `soprano` sets pitch; `soft` and `hushed` set level. Writing only `soprano` gets you a soprano at full operatic force, which is the opposite of airy.
 
+## Producer-style brief — the durable prompting guide
+
+**Read `suno-lab/docs/suno-producer-style-guide.md` before writing a complex
+style box.** It contains the full producer-brief architecture, the under-1000-
+character constraint, the measured Amazing Me handoff pattern, lyric budgeting,
+local repair workflow, and the one-variable-at-a-time eval protocol.
+
+Core rule: **Identity → Pulse → Players → Performance → Arc → Mix → Constraints.**
+Section behavior must be described as musical behavior in the style brief, not
+left solely to a bracket tag. A long instrumental opening is described as an
+extended full-band passage before the first vocal; `[Intro | 12 Bars]` does not
+allocate bars.
+
+For two singers, keep the female's timbre and lyric roles stable, give each
+voice a named role, and use ad-libs that begin **under the current singer**
+before the next voice enters. Never silently recast the user's singers while
+borrowing a sequencing pattern from another song.
+
+## The measured "female-anchor / male-burst" split
+
+Verified 2026-12-03 by running a 13-chunk voice map over **WHITE JAM - Amazing Me**
+(3:12, 115.4 BPM, F# major) — a real hit with the exact male/female/call-and-response
+pattern the user wanted. Source: https://www.youtube.com/watch?v=M9FPQjm4rzU
+
+**The split is not 50/50.** Female leads ~2/3 of lead-vocal time. Male rap is a
+series of **10–15 second inserted bursts**, never a co-equal verse section.
+
+**The handoff rule that actually sequences it:**
+```
+female singing
+   └─ male ad-libs (yeah / go / let go) start 2-6s BEFORE the switch,
+      while she is still on lead          ← the bridge
+male takes lead, female exits
+   └─ she re-enters ~10-15s later
+```
+Every single male entrance in the track was preceded by this ad-lib bridge.
+Without it, two-voice prompts tend to collapse into one blended singer.
+
+**Other measured behaviours:**
+- Male as **backing layer**, not lead: rhythmic chants under her final-section melody;
+  `Still` / `Oh` interjections between her chorus phrases.
+- A spoken **`Let's go` / `Yo` cue** launches several male sections.
+- **True unison is rare** — brief overlaps only; almost everything is strict
+  alternation.
+- **English code-switching pattern:** short repeated English hook phrases at
+  chorus ends, and English fragments in *parentheses* as ad-libs. Verses stay
+  predominantly Japanese with occasional English words.
+- **Layered female harmonies** on repetitive refrain tails (`stay stay stay`).
+
+**Do NOT write both the Japanese line and its romaji into the lyrics box.** The
+user's own source had them side by side; Suno would sing the romanization as
+extra syllables. Pick one script only.
+
+**Application:** for a female-led track with male rap, do not write
+"male verses / female choruses". Write "female anchor, male rap bursts after a
+female block, male ad-libs bridge every handoff", and name the roles explicitly
+using the casting pattern in the next section.
+
+## Multi-voice casting — the technique real users actually get to work
+
+**This overturns the "keep the style box to one dense line" advice below, for the two-voice case only.** Verified 2026-12-03 by pulling actual published Suno style prompts off a public playlist ([LuriMari](https://suno.com/playlist/810cc4a8-de2e-4334-badf-10f706c30db1)) — these are prompts people shipped songs with, not theory.
+
+The pattern is **named roles, not adjectives**:
+
+```
+Twin vocal performance with equal presence.
+Verse A is performed by Luri only.
+Verse B is performed by Mari only.
+Do not use one continuous vocalist.
+
+Luri:
+Low husky tone, cool, sharp, rhythmic delivery.
+
+Mari:
+Bright cute high tone, expressive, playful but aggressive delivery.
+
+They alternate clearly between Verse A and Verse B.
+Hooks are performed in unison by both voices together.
+```
+
+Why this works and "female vocal" does not:
+1. **Each voice gets its own labelled block**, so Suno treats them as two entities rather than averaging one description.
+2. **Role assignment is explicit** — "Verse A is performed by Luri only" is a casting instruction, not a timbre hint.
+3. **`Do not use one continuous vocalist.`** is a direct negative aimed at the exact failure mode we hit.
+4. **Section labels are referenced by name** (`Verse A`, `Verse B`, `Hooks`), so the lyrics box can use the same words and the mapping is unambiguous.
+5. **Unison is specified where wanted** — "Hooks are performed in unison by both voices" — so blending is a decision, not an accident.
+
+Another published variant assigns by function instead of section letter:
+
+```
+Luri performs ALL rap sections only.
+Luri handles all verses and pre-choruses.
+Mari performs ALL hook / chorus sections only.
+Do not swap vocal roles.
+Do not mix voices within the same section.
+Maintain consistent vocal roles throughout the entire song.
+```
+
+And these boxes run **long** — 800+ characters, multi-line, with prose sentences. So the "one dense line" rule below is wrong for complex vocal casting. Long is fine **when the length is structured** (labelled blocks) rather than a comma soup. What kills a style box is unstructured length, not length.
+
+**Apply to our case:** give the male and female invented role names (or use `Male Voice` / `Female Voice`), state which sections each owns, add the anti-blend negative, and keep the descriptive blocks short. Use the same role names in the lyrics box tags.
+
 ## Style box length — the box is not free space
-The style box is a controlled vocabulary, not a paragraph. Long prose style boxes make Suno **ignore or blend** later clauses, and the most-crowded clause is always the quieter voice. Keep it to roughly **one dense line**, and put the rest into section tags.
+The style box is a controlled vocabulary, not a paragraph. **Unstructured** length makes Suno ignore or blend later clauses, and the most-crowded clause is always the quieter voice. Note the multi-voice exception above: labelled, block-structured boxes run 800+ characters and work fine. The rule is *structure*, not brevity — but for a single-voice song, one dense line is still the safest default.
 
 Two specific traps, both seen in real boxes:
 - **Contradiction inside the box.** A box that opens `dense loud rock mix, heavy compression` and later asks for `fragile intimate vocal` has described a signal that cannot exist — the compressor wins. To get an intimate section, the *section tag* must remove the density: `[Chorus | Female | Alone | Band Nearly Silent | Sparse]`.

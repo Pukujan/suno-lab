@@ -83,6 +83,17 @@ python3 scripts/new_song.py --url 'https://youtube.com/watch?v=...' --title 'Vel
 
 See `docs/workflow.md` for the full loop.
 
+## Durable guides
+
+- **`docs/suno-producer-style-guide.md`** — the current producer-style Suno
+  prompting guide: arrangement behavior in the style brief, under-1000-character
+  style boxes, female/male role casting, the measured ad-lib handoff pattern,
+  and the one-variable-at-a-time eval protocol.
+- `docs/suno-prompting.md` — official Suno capabilities and citations.
+- `docs/songs/velonica.md` — measured reference-track facts.
+- `~/.dsh/skills/suno-from-youtube/SKILL.md` — analysis and listening workflow;
+  it links to the producer guide for complex prompt construction.
+
 ## Verified live 2026-12-03
 
 Everything below was exercised against the real API, not assumed:

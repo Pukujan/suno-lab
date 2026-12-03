@@ -1,0 +1,13 @@
+{
+  "prompt_version_id": "9affdbed-6583-4680-ab3a-bea79ce7d853",
+  "session_id": "78279566-3fb0-4643-ba91-10335f6d5179",
+  "version_no": 8,
+  "parent_version_id": "38584625-53f0-453f-b6d5-6d147e528677",
+  "model": "v6",
+  "weirdness": 35.0,
+  "style_influence": "strong",
+  "vocal_gender": "female",
+  "exclude": "one continuous blended vocalist, male-led full verses, shouted female vocal, operatic soprano, constant backing choir, excessive vocal runs, long hall reverb on lead vocal",
+  "rationale": "test producer-style arrangement arc plus Amazing Me handoff pattern, keeping the user's original lyric roles and female timbre",
+  "diff": "style brief now explicitly sustains an extended instrumental introduction, defines female-led verses and male bursts, and places handoff behavior in the main brief rather than only in tags"
+}
